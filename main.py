@@ -1,1 +1,2 @@
-print("Hello Git")
+name = input("Введите имя: ")
+print(f"Привет из основной ветки, {name}")
